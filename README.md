@@ -5,7 +5,7 @@
   "name":"CITE DE DAVID",
   "number":"601",
   "description":"adio Télé Cité de David, la première chaine chrétienne en République du Congo sur TNT. contactez-nous : citededavid242@gmail.com",
-  "live_url":"http://ip-pro.berosat.live/hls/live/CITE-DAVID/index.m3u8",
+  "live_url":"https://ip-pro.berosat.live/hls/live/CITE-DAVID/index.m3u8",
   "thumbnail":"https://od.lk/s/M18yOTY0MTI1OTJf/citededavid.jpg",
   "categorie":"RELIGION"
   },
@@ -14,7 +14,7 @@
   "name":"ESAIE 45 TELE",
   "number":"601",
   "description":"Esaie 45 tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information. ESAIE 45 TELE vous accompagne pour la diffusion et la production audiovisuelle de vos contenus. Un instrument pour la groire du Dieu vivant, le pere de notre sauveur et seigneur Jesus-Christ. ESAIE 45 TELE, notre monde de la spiritualite.",
-  "live_url":"http://ip-pro.berosat.live/hls/live/ESAIE45-TV/index.m3u8",
+  "live_url":"https://ip-pro.berosat.live/hls/live/ESAIE45-TV/index.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ2Xw",
   "categorie":"RELIGION"
   },
@@ -38,11 +38,11 @@
   },
   "4":{
   "id":"5",
-  "name":"CCPV TV",
+  "name":"RTAE HD",
   "number":"601",
-  "description":"CCPV TV est une chaine chrétienne d'Évangélisation Mondiale avec des programmes riche pour l'édification des chrétiens tels que, prédications, enseignements, prières, adoration louange et tant d'autres",
-  "live_url":"https://stream.berosat.live/hls/ccpv-tv/ccpv-tv.m3u8",
-  "thumbnail":"https://od.lk/s/M18yNjQ1ODkyOTlf/ccpv.jpg",
+  "description":"Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
+  "live_url":"https://stream.berosat.live/hls/rtae/rtae.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
   "categorie":"RELIGION"
   },
   "5":{
@@ -74,11 +74,11 @@
   },
   "8":{
   "id":"9",
-  "name":"CPT TV",
+  "name":"RTVA HD",
   "number":"601",
-  "description":"CPT TV (Christ Puissance pour notre Transformation Télévision) 1 Corinthiens 2:4-5. Nous émettons depuis la ville de Kinshasa en République Démocratique du Congo",
-  "live_url":"https://stream.berosat.live/hls/cpt-tv/cpt-tv.m3u8",
-  "thumbnail":"https://od.lk/thumb/M18zMzcyNTU3MTJfQzF3OUc",
+  "description":"La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
+  "live_url":"https://stream.berosat.live/hls/rtva/rtva.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfMTAxMTMzMjgzX0VZV0Ns",
   "categorie":"RELIGION"
   }
 }
