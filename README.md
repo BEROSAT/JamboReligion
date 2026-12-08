@@ -80,12 +80,29 @@
   "live_url":"https://stream.berosat.live/hls/rtva/rtva.m3u8",
   "thumbnail":"https://od.lk/thumb/NDZfMTAxMTMzMjgzX0VZV0Ns",
   "categorie":"RELIGION"
+  },
+  "9":{
+  "id":"10",
+  "name":"ESAIE 45 TELE",
+  "number":"601",
+  "description":"Esaie 45 tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information. ESAIE 45 TELE vous accompagne pour la diffusion et la production audiovisuelle de vos contenus. Un instrument pour la groire du Dieu vivant, le pere de notre sauveur et seigneur Jesus-Christ. ESAIE 45 TELE, notre monde de la spiritualite.",
+  "live_url":"https://pro-iptv.berosat.live/hls/esaie-hd/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ2Xw",
+  "categorie":"RELIGION"
   }
 }
 
 
 
-
+ "13":{
+  "id": "13",
+  "name": "KING TV",
+  "number":"614",
+  "description": "614",
+  "live_url": "https://pro-iptv.berosat.live/hls/esaie-hd/index.m3u8",
+  "thumbnail": "https://od.lk/s/M18yOTE1MjUwMzFf/kingrdc.jpg",
+  "categorie": "RELIGION"
+  },
 
 
    "2":{
@@ -160,15 +177,7 @@
   "thumbnail": "https://od.lk/s/NDZfNzU4ODg3MDJf/lumiere-tv.png",
   "categorie": "RELIGION"
   },
-  "13":{
-  "id": "13",
-  "name": "KING TV",
-  "number":"614",
-  "description": "614",
-  "live_url": "http://89.163.146.99/KING_TV/tracks-v1a1/mono.m3u8",
-  "thumbnail": "https://od.lk/s/M18yOTE1MjUwMzFf/kingrdc.jpg",
-  "categorie": "RELIGION"
-  },
+ 
   "14":{
   "id": "14",
   "name": "CHOSEN TV",
