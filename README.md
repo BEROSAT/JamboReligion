@@ -83,11 +83,11 @@
   },
   "9":{
   "id":"10",
-  "name":"ESAIE 45 TELE",
+  "name":"JERUBAAL TV",
   "number":"601",
-  "description":"Esaie 45 tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information. ESAIE 45 TELE vous accompagne pour la diffusion et la production audiovisuelle de vos contenus. Un instrument pour la groire du Dieu vivant, le pere de notre sauveur et seigneur Jesus-Christ. ESAIE 45 TELE, notre monde de la spiritualite.",
-  "live_url":"https://pro-iptv.berosat.live/hls/esaie-hd/index.m3u8",
-  "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ2Xw",
+  "description":"JERUBAAL TV, est une chaîne télévision qui nous réconcilie avec le CHRIST, Évangélisations, Prédications et Enseignants de la Parole de DIEU, Prières d’impact, Transformation.",
+  "live_url":"https://stream.berosat.live/hls/jerubaal/jerubaal.m3u8",
+  "thumbnail":"https://od.lk/s/NzZfMTIyMTk4MDAwXw/jerubaal.jpg",
   "categorie":"RELIGION"
   }
 }
