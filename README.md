@@ -3,7 +3,7 @@
   "0":{
   "id":"1",
   "name":"CITE DE DAVID",
-  "number":"601",
+  "number":"101",
   "description":"adio Télé Cité de David, la première chaine chrétienne en République du Congo sur TNT. contactez-nous : citededavid242@gmail.com",
   "live_url":"https://ip-pro.berosat.live/hls/live/CITE-DAVID/index.m3u8",
   "thumbnail":"https://od.lk/s/M18yOTY0MTI1OTJf/citededavid.jpg",
@@ -12,7 +12,7 @@
   "1":{
   "id":"2",
   "name":"ESAIE 45 TELE",
-  "number":"601",
+  "number":"102",
   "description":"Esaie 45 tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information. ESAIE 45 TELE vous accompagne pour la diffusion et la production audiovisuelle de vos contenus. Un instrument pour la groire du Dieu vivant, le pere de notre sauveur et seigneur Jesus-Christ. ESAIE 45 TELE, notre monde de la spiritualite.",
   "live_url":"https://ip-pro.berosat.live/hls/live/ESAIE45-TV/index.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ2Xw",
@@ -21,7 +21,7 @@
   "2":{
   "id":"3",
   "name":"GOLGOTHA TV",
-  "number":"601",
+  "number":"103",
   "description":"Golgotha télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables",
   "live_url":"https://stream.berosat.live/hls/golgotha-tv/golgotha-tv.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDUwXw",
@@ -30,7 +30,7 @@
   "3":{
   "id":"4",
   "name":"DER-TV",
-  "number":"601",
+  "number":"104",
   "description":"DER TV (DESTINED TO REIGN CHURCH) ou encore (EGLISE DESTINEE A REGNER) est une chaîne chrétienne qui diffuse la bonne nouvelle de l'abondance de grâce à tous, dans le but d'aider les chretiens à découvrir les richesses de gloire qu'ils ont reçues lorsqu'ils ont été sauvés. C'est une chaîne qui appartient à Église Destinée à Régner",
   "live_url":"https://stream.berosat.live/hls/der-tv/der-tv.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ0Xw",
@@ -39,7 +39,7 @@
   "4":{
   "id":"5",
   "name":"RTAE HD",
-  "number":"601",
+  "number":"105",
   "description":"Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
   "live_url":"https://stream.berosat.live/hls/rtae/rtae.m3u8",
   "thumbnail":"https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
@@ -48,7 +48,7 @@
   "5":{
   "id":"6",
   "name":"ONE TV",
-  "number":"601",
+  "number":"106",
   "description":"ONE-TV est une chaine Chrétienne qui dispose d'enseignements biblique, des prédications et d'exhortations pour le développement de votre foi chrétienne. Pour tout Contact, +393511002758 ou +243998340060 ou +32499901865",
   "live_url":"https://live-onetv.eu:5866/hls/Clive1.m3u8",
   "thumbnail":"https://od.lk/s/M18yNjg3NzI2NDlf/onetvok.jpg",
@@ -57,7 +57,7 @@
   "6":{
   "id":"7",
   "name":"POURIM-RTV",
-  "number":"601",
+  "number":"107",
   "description":"POURIM RTV — La Voix de l’Émancipation Spirituelle, Pourim RTV est une chaîne de radio-télévision web chrétienne prophétique, née pour être le canal de l’émancipation spirituelle de l’homme et de sa famille. Elle diffuse 24h/24 un contenu inspiré, puissant et centré sur la transformation des vies par la Parole de Dieu, la prière, l’adoration, l’enseignement biblique profond et des émissions qui réveillent la destinée. Notre mission : Délivrer, enseigner, équiper et élever des hommes et des femmes pour un impact durable dans le monde spirituel et physique. À travers ses programmes dynamiques et prophétiques, Pourim RTV brise les chaînes de l’ignorance, restaure les familles, éveille les consciences, et conduit chacun à découvrir son identité, sa mission et sa place dans le plan divin. Pourim RTV est une voix prophétique pour les temps de la fin..",
   "live_url":"https://video.streamerr.co/hls/sd2db0e477d/live.m3u8",
   "thumbnail":"https://od.lk/s/NDZfODI4MzE5MDBf/pourim.jpg",
@@ -66,7 +66,7 @@
   "7":{
   "id":"8",
   "name":"RTP HD",
-  "number":"601",
+  "number":"108",
   "description":"Radio Télé Puissance est la première chaine chrétienne en République Democratique du Congo",
   "live_url":"https://stream.berosat.live/hls/rtp-hd/rtp-hd.m3u8",
   "thumbnail":"https://od.lk/thumb/NDZfOTc0NDc5MTRfb1VOYVo",
@@ -75,7 +75,7 @@
   "8":{
   "id":"9",
   "name":"RTVA HD",
-  "number":"601",
+  "number":"109",
   "description":"La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
   "live_url":"https://stream.berosat.live/hls/rtva/rtva.m3u8",
   "thumbnail":"https://od.lk/thumb/NDZfMTAxMTMzMjgzX0VZV0Ns",
@@ -84,7 +84,7 @@
   "9":{
   "id":"10",
   "name":"JERUBAAL TV",
-  "number":"601",
+  "number":"110",
   "description":"JERUBAAL TV, est une chaîne télévision qui nous réconcilie avec le CHRIST, Évangélisations, Prédications et Enseignants de la Parole de DIEU, Prières d’impact, Transformation.",
   "live_url":"https://stream.berosat.live/hls/jerubaal/jerubaal.m3u8",
   "thumbnail":"https://od.lk/s/NzZfMTIyMTk4MDAwXw/jerubaal.jpg",
