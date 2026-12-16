@@ -89,20 +89,21 @@
   "live_url":"https://stream.berosat.live/hls/jerubaal/jerubaal.m3u8",
   "thumbnail":"https://od.lk/s/NzZfMTIyMTk4MDAwXw/jerubaal.jpg",
   "categorie":"RELIGION"
+  },
+  "10":{
+  "id": "11",
+  "name": "KAKA-YESU TV",
+  "number":"111",
+  "description": "=TOUT POUR JSUS=, Kaka Ysu télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables",
+  "live_url": "https://pro-iptv.berosat.live/hls/kaka-yesu/index.m3u8",
+  "thumbnail": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI",
+  "categorie": "RELIGION"
   }
 }
 
 
 
- "13":{
-  "id": "13",
-  "name": "KING TV",
-  "number":"614",
-  "description": "614",
-  "live_url": "https://pro-iptv.berosat.live/hls/esaie-hd/index.m3u8",
-  "thumbnail": "https://od.lk/s/M18yOTE1MjUwMzFf/kingrdc.jpg",
-  "categorie": "RELIGION"
-  },
+ 
 
 
    "2":{
