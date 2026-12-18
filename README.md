@@ -98,6 +98,15 @@
   "live_url": "https://pro-iptv.berosat.live/hls/kaka-yesu/index.m3u8",
   "thumbnail": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI",
   "categorie": "RELIGION"
+  },
+  "11":{
+  "id": "12",
+  "name": "NURU TV",
+  "number":"112",
+  "description": "NURU radio télévision c’est une chaîne religieuse émettant depuis la République démocratique du Congo 🇨🇩 dans la province du haut katanga tout précisément dans la ville de LIKASI NOTRE fréquence radio 90.5 Fm ,  525.25 MHz à la télévision",
+  "live_url": "http://ip-pro.berosat.live/hls/live/NURU-TV/index.m3u8",
+  "thumbnail": "https://od.lk/thumb/NDNfNDcxMDM2Mzhf",
+  "categorie": "RELIGION"
   }
 }
 
